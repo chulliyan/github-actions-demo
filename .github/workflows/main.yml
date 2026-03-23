@@ -1,0 +1,9 @@
+---
+name: workflow to run linux command
+on: workflow_dispatch
+jobs:
+    job1:
+      runs-on: ubuntu-latest
+      steps:
+        - name: run linux command
+          run: echo "Hello All"
